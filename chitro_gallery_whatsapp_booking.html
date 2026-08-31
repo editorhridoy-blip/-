@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>চিত্র গ্যালারী | Packages</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;700&family=Inter:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080807;color:#f5f0e5;font-family:Inter,Arial,sans-serif}
+header{height:78px;border-bottom:1px solid #33250b;display:flex;align-items:center;justify-content:space-between;padding:0 4%;position:sticky;top:0;z-index:20;background:#090908f5;backdrop-filter:blur(12px)}
+.logo{color:#e8b32b;font-family:'Noto Serif Bengali';font-weight:700;font-size:21px;text-decoration:none}.logo small{display:block;font:8px Inter;color:#aaa;letter-spacing:2px}
+nav{display:flex;gap:25px;font-size:13px}nav a{color:#ddd;text-decoration:none}nav a:hover{color:#e7b32b}
+.bookTop{border:1px solid #b9840d;border-radius:9px;padding:11px 17px;color:#f0b92d;text-decoration:none}
+.hero{padding:72px 4% 55px;background:radial-gradient(circle at 80% 20%,#6b470c44,transparent 35%),linear-gradient(180deg,#0d0b07,#080807)}
+.ey{color:#dfad24;letter-spacing:3px;font-size:11px}.hero h1{font:700 52px 'Noto Serif Bengali';margin:12px 0}.hero p{color:#999;max-width:650px}
+section{padding:50px 4%}.title h2{font:700 36px 'Noto Serif Bengali';margin:8px 0}.title p{color:#999}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}.filter{background:transparent;border:1px solid #4b360c;color:#ccc;padding:9px 17px;border-radius:22px;cursor:pointer}.filter.active{background:#dfa91f;color:#171107}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#11100d;border:1px solid #4d380d;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px #0007}.photo{height:150px;background:linear-gradient(135deg,#19150c,#0a0907);display:flex;align-items:center;justify-content:center;border-bottom:1px solid #30230a}.photo span{font-size:11px;letter-spacing:3px;color:#705414}.body{padding:17px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.top h3{font:700 22px 'Noto Serif Bengali';margin:0}.price{color:#f0bd35;font-weight:700;white-space:nowrap}.type{font-size:12px;color:#eee;margin-top:3px}.desc{color:#999;font-size:11px;line-height:1.55;min-height:37px;margin-top:10px}.meta{display:flex;justify-content:space-around;text-align:center;border-top:1px solid #35270e;border-bottom:1px solid #35270e;padding:11px 0;margin:13px 0;font-size:10px;color:#ddd}.actions{display:flex;gap:9px}.btn{flex:1;text-align:center;border:1px solid #62470d;border-radius:8px;padding:11px 5px;color:#e7b42b;text-decoration:none;font-size:12px;cursor:pointer;background:transparent}.btn.gold{background:#e0a91f;color:#171107;border-color:#e0a91f;font-weight:700}
+.booking{background:linear-gradient(135deg,#0c0b08,#171108);border-top:1px solid #302308}.form{max-width:850px;display:grid;grid-template-columns:1fr 1fr;gap:13px}.form input,.form select,.form textarea{width:100%;padding:13px;border-radius:8px;border:1px solid #4b370e;background:#0c0b09;color:#eee;outline:none}.form textarea{grid-column:1/-1;min-height:105px}.full{grid-column:1/-1}.submit{border:0;border-radius:8px;padding:13px 20px;background:#e0a91f;color:#171107;font-weight:700;cursor:pointer}
+.toast{position:fixed;right:18px;bottom:18px;background:#e0a91f;color:#171107;padding:12px 18px;border-radius:8px;display:none;z-index:30}
+footer{border-top:1px solid #4b370f;padding:30px 4%;display:flex;justify-content:space-around;text-align:center;color:#e2b335}footer span{display:block;color:#999;font-size:11px;margin-top:6px}
+@media(max-width:850px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:40px}}
+@media(max-width:520px){header{height:65px}.logo{font-size:17px}.bookTop{font-size:11px;padding:9px}.hero{padding:48px 4% 35px}.hero h1{font-size:33px}.grid{grid-template-columns:1fr 1fr;gap:9px}.photo{height:125px}.body{padding:11px}.top h3{font-size:17px}.price{font-size:12px}.desc{font-size:10px}.meta{font-size:8px}.btn{font-size:10px;padding:9px 2px}.form{grid-template-columns:1fr}.form textarea,.full{grid-column:auto}.title h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#">চিত্র গ্যালারী<small>PHOTOGRAPHY & CINEMATOGRAPHY</small></a>
+<nav><a href="#packages">প্যাকেজ</a><a href="#booking">বুকিং</a><a href="#contact">যোগাযোগ</a></nav>
+<a class="bookTop" href="#booking">বুকিং করুন</a>
+</header>
+
+<div class="hero">
+<div class="ey">OUR PACKAGES</div>
+<h1>আপনার জন্য সঠিক প্যাকেজ</h1>
+<p>Wedding Photography ও Cinematography-এর জন্য আপনার প্রয়োজন অনুযায়ী প্যাকেজ বেছে নিন এবং সরাসরি বুকিং করুন।</p>
+</div>
+
+<section id="packages">
+<div class="title"><div class="ey">OUR PACKAGES</div><h2>প্যাকেজসমূহ</h2><p>ছবি ছাড়া পরিষ্কার ও প্রিমিয়াম Black & Gold ডিজাইন। প্রতিটি প্যাকেজে সরাসরি <b>বুক করুন</b> বাটন আছে।</p></div>
+<div class="filters">
+<button class="filter active" data-filter="all">সব</button><button class="filter" data-filter="Photography">Photography</button><button class="filter" data-filter="Cinematography">Cinematography</button><button class="filter" data-filter="Premium">Premium</button>
+</div>
+<div class="grid" id="cards"></div>
+</section>
+
+<section class="booking" id="booking">
+<div class="title"><div class="ey">BOOK YOUR DATE</div><h2>বুকিং করুন</h2><p>প্যাকেজ নির্বাচন করে আপনার তথ্য পাঠান।</p></div>
+<form class="form" id="bookingForm">
+<input required name="name" placeholder="আপনার নাম">
+<input required name="phone" placeholder="মোবাইল নম্বর">
+<input required type="date" name="date">
+<select required name="event"><option value="">অনুষ্ঠান নির্বাচন করুন</option><option>Wedding</option><option>Holud</option><option>Reception</option><option>Other</option></select>
+<input required name="location" placeholder="অনুষ্ঠানের ঠিকানা">
+<select required name="package" id="packageSelect"><option value="">প্যাকেজ নির্বাচন করুন</option></select>
+<textarea name="note" placeholder="অতিরিক্ত তথ্য / নোট"></textarea>
+<div class="full"><button class="submit" type="submit">বুকিং রিকোয়েস্ট পাঠান</button></div>
+</form>
+</section>
+
+<footer id="contact">
+<div>☎ 01745165052<br>01609390200<span>যোগাযোগ</span></div>
+<div>⌖ Chatalpar, Nasirnagar,<br>Brahmanbaria<span>ঠিকানা</span></div>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const packages=[
+['Dream Offer','24,500 Tk','Photography','Photography + Cinematography + Free Drone Short','1 Photographer','1 Cinematographer','Drone Short'],
+['Only Cine','20,000 Tk','Cinematography','Cinematography-focused package','—','1 Cinematographer','—'],
+['Regular','25,000 Tk','Photography','Balanced photo + video coverage','1 Photographer','1 Cinematographer','—'],
+['Classic','30,000 Tk','Photography','Premium classic wedding coverage','1 Photographer','1 Cinematographer','—'],
+['Silver','50,000 Tk','Premium','2 Photographers + Drone + Post Wedding Short','2 Photographers','Drone Short','Post Wedding'],
+['Golden','70,000 Tk','Premium','3 Photographers + 2 Cinematographers','3 Photographers','2 Cinematographers','Drone'],
+['Diamond','1,10,000 Tk','Premium','3 Photographers + 3 Cinematographers + Drone + Premium Album','3 Photographers','3 Cinematographers','Drone Cinematic'],
+['Premium','1,20,000 Tk','Premium','All Day Coverage + 3 Photographers + 3 Cinematographers + Drone + Cinematic Film','3 Photographers','3 Cinematographers','Premium Album']
+];
+const cards=document.getElementById('cards');
+function render(filter='all'){
+ cards.innerHTML=packages.filter(p=>filter==='all'||p[2]===filter).map(p=>`
+ <article class="card">
+ <div class="photo"><span>CHITRA GALLERY</span></div>
+ <div class="body"><div class="top"><h3>${p[0]}</h3><span class="price">${p[1]}</span></div>
+ <div class="type">${p[2]}</div><div class="desc">${p[3]}</div>
+ <div class="meta"><div>📷<br>${p[4]}</div><div>🎥<br>${p[5]}</div><div>🚁<br>${p[6]}</div></div>
+ <div class="actions"><a class="btn" href="#booking" onclick="choose('${p[0]}')">বিস্তারিত</a><a class="btn gold" href="#booking" onclick="choose('${p[0]}')">বুক করুন</a></div>
+ </div></article>`).join('');
+}
+render();
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(b.dataset.filter)});
+const sel=document.getElementById('packageSelect');
+packages.forEach(p=>sel.add(new Option(p[0]+' — '+p[1],p[0])));
+function choose(name){sel.value=name}
+document.getElementById('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();
+
+ const data=Object.fromEntries(new FormData(e.target));
+ const id='CG-'+Date.now().toString().slice(-6);
+
+ // Save booking locally
+ const old=JSON.parse(localStorage.getItem('chitraBookings')||'[]');
+ old.push({...data,id,status:'Pending',createdAt:new Date().toISOString()});
+ localStorage.setItem('chitraBookings',JSON.stringify(old));
+
+ // Send booking details to CHITRO GALLERY WhatsApp
+ const whatsappNumber='8801745165051';
+ const message =
+ `📸 CHITRO GALLERY — NEW BOOKING\n\n`+
+ `🆔 Booking ID: ${id}\n`+
+ `👤 Customer Name: ${data.name}\n`+
+ `📞 Phone: ${data.phone}\n`+
+ `📅 Event Date: ${data.date}\n`+
+ `💍 Event Type: ${data.event}\n`+
+ `📍 Location: ${data.location}\n`+
+ `📦 Package: ${data.package}\n`+
+ `📝 Note: ${data.note || 'N/A'}\n\n`+
+ `Please confirm this booking.`;
+
+ const whatsappURL=`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+ document.getElementById('toast').textContent='বুকিং তৈরি হয়েছে — WhatsApp খুলছে...';
+ document.getElementById('toast').style.display='block';
+
+ window.open(whatsappURL,'_blank');
+
+ e.target.reset();
+ setTimeout(()=>document.getElementById('toast').style.display='none',5000);
+});
+localStorage.setItem('chitraBookings',JSON.stringify(old));
+document.getElementById('toast').textContent='বুকিং সফল! Booking ID: '+id;
+document.getElementById('toast').style.display='block';
+e.target.reset();
+setTimeout(()=>document.getElementById('toast').style.display='none',5000);
+});
+</script>
+</body>
+</html>
